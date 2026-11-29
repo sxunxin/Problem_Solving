@@ -9,14 +9,9 @@ class Solution {
         Arrays.sort(people);
         
         while (left <= right) {
-            if (people[left] + people[right] <= limit) {
-                left++;
-                right--;
-                cnt++;
-            } else {
-                right--;
-                cnt++;
-            }
+            if (people[left] + people[right] <= limit) left++;
+            right--;
+            cnt++;
         }
         
         return cnt;
